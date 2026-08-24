@@ -4,5 +4,4 @@
     ret = soma(2, 3);
     printf("O resultado é: %d", ret);
     return 0;
-    /*foi adicionado comentário*/ 
   }
